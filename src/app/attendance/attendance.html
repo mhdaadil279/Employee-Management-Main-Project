@@ -1,0 +1,81 @@
+<div class="form-container">
+
+  <h2>Employee Attendance</h2>
+  <p>Mark employee daily attendance.</p>
+
+  <form (ngSubmit)="markAttendance()">
+
+    <div class="form-group">
+      <label>Employee ID</label>
+      <input
+        type="text"
+        name="employeeId"
+        [(ngModel)]="attendance.employeeId"
+        required
+        placeholder="Enter Employee ID">
+    </div>
+
+    <div class="form-group">
+      <label>Employee Name</label>
+      <input
+        type="text"
+        name="employeeName"
+        [(ngModel)]="attendance.employeeName"
+        required
+        placeholder="Enter Employee Name">
+    </div>
+
+    <div class="form-group">
+      <label>Attendance Date</label>
+      <input
+        type="date"
+        name="date"
+        [(ngModel)]="attendance.date"
+        required>
+    </div>
+
+    <div class="form-group">
+      <label>Status</label>
+      <select
+        name="status"
+        [(ngModel)]="attendance.status">
+        <option value="Present">Present</option>
+        <option value="Absent">Absent</option>
+      </select>
+    </div>
+
+    <button type="submit">Mark Attendance</button>
+
+  </form>
+
+</div>
+
+<hr>
+
+<h2>Attendance Records</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Employee ID</th>
+      <th>Name</th>
+      <th>Date</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (record of attendanceList; track $index) {
+      <tr>
+        <td>{{ record.employeeId }}</td>
+        <td>{{ record.employeeName }}</td>
+        <td>{{ record.date }}</td>
+        <td>{{ record.status }}</td>
+      </tr>
+    } @empty {
+      <tr>
+        <td colspan="4">No attendance records yet.</td>
+      </tr>
+    }
+  </tbody>
+</table>

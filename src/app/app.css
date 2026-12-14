@@ -1,0 +1,21 @@
+.layout {
+    display: flex;
+    min-height: calc(100vh - 60px);
+}
+
+.content{
+    flex: 1;
+    padding: 30px;
+    background: #f1f5f9;
+}
+app-employee-form,
+.form-container,
+form,
+button {
+  pointer-events: auto !important;
+}
+
+.form-container {
+  position: relative;
+  z-index: 9999;
+}
