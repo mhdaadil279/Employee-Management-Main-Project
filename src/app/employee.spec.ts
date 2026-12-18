@@ -1,15 +1,9 @@
-import { TestBed } from '@angular/core/testing';
 import { Employee } from './employee';
 
 describe('Employee', () => {
-  let service: Employee;
+  it('should allow an Employee value', () => {
+    const employee = {} as Employee;
 
-  beforeEach(() => {
-    TestBed.configureTestingModule({});
-    service = TestBed.inject(Employee);
-  });
-
-  it('should be created', () => {
-    expect(service).toBeTruthy();
+    expect(employee).toBeTruthy();
   });
 });

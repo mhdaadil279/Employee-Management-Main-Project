@@ -1,16 +1,32 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Router, RouterOutlet, NavigationEnd } from '@angular/router';
 import { Header } from './header/header';
 import { Sidebar } from './slidebar/slidebar';
-import { EmployeeForm } from './employee-form/employee-form';
-import { EmployeeList} from './employee-list/employee-list';
+import { filter } from 'rxjs';
 
 @Component({
-  imports: [RouterOutlet, Header, Sidebar, EmployeeForm,EmployeeList],
-  selector: 'app-root', 
-  styleUrl: './app.css',
-  templateUrl: './app.html'
+  selector: 'app-root',
+  standalone: true,
+  imports: [RouterOutlet, Header, Sidebar],
+  templateUrl: './app.html',
+  styleUrl: './app.css'
 })
 export class App {
+
   protected readonly title = signal('Employee-management');
+
+  showLayout = true;
+
+  constructor(private router: Router) {
+    this.router.events
+      .pipe(filter(event => event instanceof NavigationEnd))
+      .subscribe(() => {
+        this.showLayout = this.router.url !== '/login';
+      });
+  }
+
+  logout() {
+    localStorage.removeItem('isLoggedIn');
+    this.router.navigate(['/login']);
+  }
 }

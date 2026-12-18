@@ -1,9 +1,18 @@
-<app-header></app-header>
+@if (showLayout) {
+  <div class="app-layout">
+    <div class="layout">
+      <app-sidebar></app-sidebar>
 
-<div class="layout">
-  <app-sidebar></app-sidebar>
+      <main class="content">
+        <router-outlet></router-outlet>
+      </main>
+    </div>
 
-  <main class="content">
-    <router-outlet></router-outlet>
-  </main>
-</div>
+    <div class="bottom-header">
+      <app-header></app-header>
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    </div>
+  </div>
+} @else {
+  <router-outlet></router-outlet>
+}

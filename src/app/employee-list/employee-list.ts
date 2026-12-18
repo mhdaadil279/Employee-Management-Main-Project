@@ -10,7 +10,11 @@ import { CurrencyPipe, DatePipe } from '@angular/common';
   styleUrl: './employee-list.css'
 })
 export class EmployeeList {
-
   constructor(public employeeService: EmployeeService) {}
 
+  deleteEmployee(employeeId: string) {
+    if (confirm('Delete this employee?')) {
+      this.employeeService.deleteEmployee(employeeId);
+    }
+  }
 }

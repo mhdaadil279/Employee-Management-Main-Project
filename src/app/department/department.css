@@ -1,0 +1,50 @@
+.department-container {
+  padding: 25px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+.department-container h2 {
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+.department-container form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.department-container input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  flex: 1;
+}
+
+.department-container button {
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.department-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.department-container th,
+.department-container td {
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.department-container th {
+  background: #1e293b;
+  color: white;
+}

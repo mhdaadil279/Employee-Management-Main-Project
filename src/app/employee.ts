@@ -23,4 +23,10 @@ export class EmployeeService {
   addEmployee(employee: Employee) {
     this.employeeList.update(list => [...list, employee]);
   }
+
+  deleteEmployee(employeeId: string) {
+    this.employeeList.update(list =>
+      list.filter(employee => employee.employeeId !== employeeId)
+    );
+  }
 }

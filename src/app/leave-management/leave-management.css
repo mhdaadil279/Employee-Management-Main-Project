@@ -1,0 +1,82 @@
+.leave-container {
+  padding: 25px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+.leave-container h2 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.leave-container p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.leave-container form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000d;
+  max-width: 650px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.leave-container button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.leave-container button:hover {
+  background: #1d4ed8;
+}
+
+.leave-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+}
+
+.leave-container th,
+.leave-container td {
+  padding: 13px;
+  border: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.leave-container th {
+  background: #1e293b;
+  color: white;
+}

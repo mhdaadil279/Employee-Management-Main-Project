@@ -1,21 +1,28 @@
 .layout {
-    display: flex;
-    min-height: calc(100vh - 60px);
+  display: flex;
+  min-height: calc(100vh - 70px);
 }
 
-.content{
-    flex: 1;
-    padding: 30px;
-    background: #f1f5f9;
-}
-app-employee-form,
-.form-container,
-form,
-button {
-  pointer-events: auto !important;
+.content {
+  flex: 1;
+  padding: 25px;
+  background: #e3e5e6;
+  min-width: 0;
 }
 
-.form-container {
-  position: relative;
-  z-index: 9999;
+.logout-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin: 20px;
+  font-size: 14px;
+  font-weight: 600;
 }
+
+.logout-btn:hover {
+  background: #991b1b;
+}
+
